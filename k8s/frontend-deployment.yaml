@@ -14,7 +14,10 @@ spec:
     spec:
       containers:
       - name: react-container
-        image: kanagaraj123/react-app:latest
+        image: kanagaraj123/my-forntend:v1
+        envFrom:
+            - configMapRef:
+                name: dev-config
         imagePullPolicy: Always
         ports:
         - containerPort: 80
