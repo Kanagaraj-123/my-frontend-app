@@ -32,16 +32,4 @@ jobs:
           push: true
           tags: kanagaraj123/my-frontend-app:${{ github.sha }}
 
-      - name: Update Helm Image Tag
-        run: |
-          sed -i "s/^  tag:.*/  tag: ${GITHUB_SHA}/" helm/my-frontend/values.yaml
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add helm/my-frontend/values.yaml
-
-          if ! git diff --cached --quiet; then
-            git commit -m "Update Helm image to ${GITHUB_SHA}"
-            git push
-          fi
+    
