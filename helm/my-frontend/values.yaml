@@ -2,7 +2,7 @@ replicaCount: 3
 
 image:
   repository: kanagaraj123/my-frontend-app
-  tag: ab73fc29a3b8fe968b39d7e219b9cc437a63f220
+  tag: 9b39720e028467314555a90310e1909775ac1f81
   pullPolicy: IfNotPresent
 
 service:
