@@ -13,9 +13,10 @@ spec:
       app: my-frontend-app
 
   template:
-    metadata:
-      labels:
-        app: my-frontend-app
+   metadata:
+    labels:
+      app: my-frontend-app
+      app.kubernetes.io/instance: {{ .Release.Name }}
 
     spec:
       containers:

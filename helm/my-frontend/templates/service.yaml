@@ -9,7 +9,7 @@ spec:
   type: {{ .Values.service.type }}
 
   selector:
-    app: my-frontend-app
+  app.kubernetes.io/instance: {{ .Release.Name }}
 
   ports:
     - protocol: TCP
